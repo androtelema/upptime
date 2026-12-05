@@ -6,13 +6,13 @@
     "slug": "gcms-www-uni-goettingen-de",
     "status": "up",
     "uptime": "99.54%",
-    "uptimeDay": "99.05%",
-    "uptimeWeek": "99.86%",
-    "uptimeMonth": "99.97%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.84%",
     "time": 1503,
     "timeDay": 10066,
-    "timeWeek": 3533,
+    "timeWeek": 3926,
     "timeMonth": 1905,
     "timeYear": 1477,
     "dailyMinutesDown": {
@@ -31,8 +31,7 @@
       "2026-03-11": 95,
       "2026-03-12": 80,
       "2026-05-15": 84,
-      "2026-05-14": 12,
-      "2026-12-05": 14
+      "2026-05-14": 12
     }
   },
   {
@@ -48,7 +47,7 @@
     "uptimeYear": "99.90%",
     "time": 935,
     "timeDay": 1045,
-    "timeWeek": 865,
+    "timeWeek": 901,
     "timeMonth": 891,
     "timeYear": 933,
     "dailyMinutesDown": {
@@ -70,7 +69,7 @@
     "uptimeYear": "99.90%",
     "time": 1146,
     "timeDay": 2058,
-    "timeWeek": 2258,
+    "timeWeek": 2432,
     "timeMonth": 1782,
     "timeYear": 1193,
     "dailyMinutesDown": {
@@ -110,11 +109,11 @@
     "uptimeYear": "0.00%",
     "time": 797,
     "timeDay": 397,
-    "timeWeek": 447,
+    "timeWeek": 469,
     "timeMonth": 529,
     "timeYear": 702,
     "dailyMinutesDown": {
-      "2026-12-05": 259,
+      "2026-12-05": 352,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -494,7 +493,7 @@
     "uptimeYear": "99.69%",
     "time": 654,
     "timeDay": 661,
-    "timeWeek": 625,
+    "timeWeek": 654,
     "timeMonth": 611,
     "timeYear": 664,
     "dailyMinutesDown": {
@@ -526,7 +525,7 @@
     "uptimeYear": "99.92%",
     "time": 609,
     "timeDay": 752,
-    "timeWeek": 650,
+    "timeWeek": 673,
     "timeMonth": 596,
     "timeYear": 614,
     "dailyMinutesDown": {
@@ -553,7 +552,7 @@
     "uptimeYear": "99.92%",
     "time": 721,
     "timeDay": 824,
-    "timeWeek": 745,
+    "timeWeek": 763,
     "timeMonth": 725,
     "timeYear": 730,
     "dailyMinutesDown": {
